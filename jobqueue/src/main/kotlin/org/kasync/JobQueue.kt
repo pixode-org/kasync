@@ -5,9 +5,9 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.InternalForInheritanceCoroutinesApi
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.asDeferred
 import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.channels.Channel
@@ -50,13 +50,10 @@ class JobQueue(
             }
         }
 
-        return ReadOnlyDeferred(result)
+        return result.asDeferred()
     }
 
     fun cancel() = coroutineScope.cancel()
 }
-
-@OptIn(InternalForInheritanceCoroutinesApi::class)
-private class ReadOnlyDeferred<T>(source: Deferred<T>) : Deferred<T> by source
 
 fun CoroutineScope.jobQueue(capacity: Int = Channel.UNLIMITED) = JobQueue(coroutineContext, capacity)
