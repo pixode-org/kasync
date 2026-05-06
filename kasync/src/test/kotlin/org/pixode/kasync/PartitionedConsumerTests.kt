@@ -1,4 +1,4 @@
-package org.kasync
+package org.pixode.kasync
 
 import io.kotest.assertions.nondeterministic.eventually
 import io.kotest.matchers.booleans.shouldBeFalse

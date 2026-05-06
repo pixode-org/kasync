@@ -1,7 +1,7 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 allprojects {
-    group = "org.kasync"
+    group = "org.pixode"
     version = "1.2.0"
 }
 

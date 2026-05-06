@@ -1,4 +1,4 @@
-package org.kasync
+package org.pixode.kasync
 
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred

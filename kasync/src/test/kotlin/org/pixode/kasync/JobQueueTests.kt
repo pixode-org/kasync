@@ -1,4 +1,4 @@
-package org.kasync
+package org.pixode.kasync
 
 import io.kotest.matchers.booleans.shouldBeFalse
 import io.kotest.matchers.collections.shouldBeMonotonicallyIncreasing

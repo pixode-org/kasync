@@ -1,4 +1,4 @@
-package org.kasync
+package org.pixode.kasync
 
 import io.kotest.matchers.Matcher
 import io.kotest.matchers.MatcherResult
