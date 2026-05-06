@@ -1,6 +1,6 @@
 # Kasync
 
-<a href="https://central.sonatype.com/artifact/org.kasync/jobqueue">![Maven Central Version](https://img.shields.io/maven-central/v/org.kasync/jobqueue)</a>
+<a href="https://central.sonatype.com/artifact/org.pixode/kasync">![Maven Central Version](https://img.shields.io/maven-central/v/org.pixode/kasync)</a>
 
 **Kasync** is a concurrency management library for Kotlin.
 

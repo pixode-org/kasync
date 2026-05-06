@@ -18,9 +18,9 @@ publishing {
             from(components["java"])
 
             pom {
-                name = "kasync"
-                description = "kasync is a concurrency management library for Kotlin."
-                url = "https://github.com/flavien/jobqueue"
+                name = "Kasync"
+                description = "Kasync is a concurrency management library for Kotlin."
+                url = "https://github.com/pixode-org/kasync"
                 licenses {
                     license {
                         name = "The Apache License, Version 2.0"
@@ -35,7 +35,7 @@ publishing {
                 }
                 scm {
                     connection = "scm:git:git://github.com/flavien/jobqueue.git"
-                    url = "https://github.com/flavien/jobqueue/tree/master"
+                    url = "https://github.com/pixode-org/kasync/tree/master"
                 }
             }
         }
