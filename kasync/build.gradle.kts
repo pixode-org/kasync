@@ -1,5 +1,5 @@
 dependencies {
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0-rc01")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0-rc02")
 
     testImplementation(kotlin("test"))
 
@@ -18,8 +18,8 @@ publishing {
             from(components["java"])
 
             pom {
-                name = "jobqueue"
-                description = "jobqueue is a concurrency management library for Kotlin."
+                name = "kasync"
+                description = "kasync is a concurrency management library for Kotlin."
                 url = "https://github.com/flavien/jobqueue"
                 licenses {
                     license {

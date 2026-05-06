@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 allprojects {
     group = "org.kasync"
-    version = "1.1.0"
+    version = "1.2.0"
 }
 
 plugins {
@@ -50,5 +50,5 @@ repositories {
 }
 
 dependencies {
-    kover(project(":jobqueue"))
+    kover(project(":kasync"))
 }
